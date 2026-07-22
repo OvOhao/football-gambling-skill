@@ -1,0 +1,9 @@
+# football-gambling-skill — runtime dependencies
+# Install:  pip install -r requirements.txt
+#
+# Only two third-party packages are required (everything else is Python stdlib).
+# Modelling scripts (dixon_coles.py, elo.py, aggregator.py, kelly.py) need numpy/scipy;
+# data-fetch scripts use urllib from the standard library (no `requests` needed).
+
+numpy>=1.24
+scipy>=1.10

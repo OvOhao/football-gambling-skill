@@ -17,6 +17,35 @@
 
 ---
 
+## 🏗️ Architecture / 架构
+
+```mermaid
+flowchart TD
+    A["① Snapshot<br/>odds · fixtures · team data · weather"] --> B["② Intel Agent<br/>tier news / injuries"]
+    A --> C["③ Tactics Agent<br/>FIFA official data → features"]
+    B --> D["④ Models Agent<br/>Dixon-Coles + Elo (logit fusion)"]
+    C --> D
+    D --> E["⑤ Synthesis Agent<br/>market-anchored vector"]
+    E --> F["⑥ Red-Team Agent<br/>adversarial challenge"]
+    F --> G["⑦ Review · ≤2 rounds"]
+    G --> H["⑧ De-vig · shin method"]
+    H --> I["⑨ Aggregate<br/>fused 1X2 + disagreement band"]
+    I --> J["⑩ Edge · fractional Kelly<br/>strict NO-BET rule"]
+    J --> K["⑪ Log vectors"]
+    K --> L["⑫ Report · 7 sections"]
+    L --> M["⑬ Post-match Review<br/>distil generalizable lessons"]
+
+    MKT[("💰 Market money<br/>Polymarket / Pinnacle")] -. anchor .-> E
+    MKT -. anchor .-> I
+
+    classDef agent fill:#eef6ff,stroke:#3b82f6,color:#0b3d91;
+    classDef market fill:#fff7ed,stroke:#f59e0b,color:#7c2d12;
+    class B,C,D,E,F agent;
+    class MKT market;
+```
+
+---
+
 # 🇨🇳 中文
 
 ## 📌 简介
@@ -93,7 +122,7 @@ git clone https://github.com/<your-name>/football-gambling-skill.git
 cd football-gambling-skill
 
 # 依赖(需要 numpy / scipy)
-pip install numpy scipy requests
+pip install -r requirements.txt
 
 # 配置 API 密钥
 cp .env.example .env
@@ -219,7 +248,7 @@ Three independent pre-match calls on the Final (Spain vs Argentina), **all corre
 git clone https://github.com/<your-name>/football-gambling-skill.git
 cd football-gambling-skill
 
-pip install numpy scipy requests
+pip install -r requirements.txt
 
 cp .env.example .env      # then fill in your own API keys
 set -a; source .env; set +a
