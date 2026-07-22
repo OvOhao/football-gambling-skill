@@ -1,0 +1,51 @@
+{
+  "scenario": true,
+  "do_not_log": true,
+  "label": "自定义展示版",
+  "disclaimer": "SCENARIO / display only — one or more probabilities were hand-set for illustration. NOT the model's real output; never logged or settled. See overrides_applied for what changed.",
+  "fixture": "Haiti vs Scotland",
+  "probs_1x2": {
+    "home": 0.1586,
+    "draw": 0.212,
+    "away": 0.6294
+  },
+  "totals": {
+    "over_1.5": 0.58,
+    "over_2.5": 0.6378,
+    "over_3.5": 0.4166
+  },
+  "top_scorelines": [
+    {
+      "score": "0-1",
+      "p": 0.175
+    },
+    {
+      "score": "0-2",
+      "p": 0.1193
+    },
+    {
+      "score": "0-3",
+      "p": 0.1004
+    },
+    {
+      "score": "1-2",
+      "p": 0.0907
+    },
+    {
+      "score": "1-1",
+      "p": 0.0782
+    }
+  ],
+  "overrides_applied": [
+    {
+      "field": "score.0-1",
+      "real": 0.0881,
+      "set": 0.175
+    },
+    {
+      "field": "under_1.5",
+      "real": 0.1539,
+      "set": 0.42
+    }
+  ]
+}

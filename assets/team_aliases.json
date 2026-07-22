@@ -1,0 +1,64 @@
+{
+  "_comment": "Canonical names (= training data / wc2026_teams.txt) mapped to variants used by The Odds API, FIFA, ESPN, bookmakers. snapshot.py matches against canonical + all aliases, case-insensitive. Extend this file when a 'matched: false' occurs.",
+  "aliases": {
+    "United States": [
+      "USA",
+      "United States of America",
+      "USMNT",
+      "US"
+    ],
+    "South Korea": [
+      "Korea Republic",
+      "Republic of Korea",
+      "Korea Rep",
+      "Korea"
+    ],
+    "Ivory Coast": [
+      "Côte d'Ivoire",
+      "Cote d'Ivoire",
+      "Cote dIvoire",
+      "Ivory Coast",
+      "Cote d Ivoire"
+    ],
+    "Iran": [
+      "IR Iran",
+      "Iran IR",
+      "Islamic Republic of Iran"
+    ],
+    "Cape Verde": [
+      "Cabo Verde",
+      "Cape Verde Islands"
+    ],
+    "DR Congo": [
+      "Congo DR",
+      "Democratic Republic of Congo",
+      "Congo-Kinshasa",
+      "DRC"
+    ],
+    "Curaçao": [
+      "Curacao"
+    ],
+    "Czech Republic": [
+      "Czechia",
+      "Czech Rep"
+    ],
+    "Bosnia and Herzegovina": [
+      "Bosnia-Herzegovina",
+      "Bosnia & Herzegovina",
+      "Bosnia"
+    ],
+    "Turkey": [
+      "Türkiye",
+      "Turkiye"
+    ],
+    "Saudi Arabia": [
+      "KSA"
+    ],
+    "Netherlands": [
+      "Holland"
+    ],
+    "New Zealand": [
+      "NZ"
+    ]
+  }
+}

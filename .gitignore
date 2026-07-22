@@ -1,0 +1,26 @@
+# ---- secrets ----
+.env
+*.token.json
+.fifa_token.json
+
+# ---- personal / runtime data (never publish) ----
+runs/
+snapshots/
+predictions.jsonl
+bracket_state_*.json
+*_cache.json
+geo_cache.json
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- os / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

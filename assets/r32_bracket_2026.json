@@ -1,0 +1,23 @@
+{
+  "_comment": "2026 World Cup Round-of-32 pairings (FIFA regs via Wikipedia). Slot codes: '1X'=winner of group X, '2X'=runner-up, '3:CLUSTER'=one of the 8 best third-placed teams from the listed groups (exact match decided by the Annex-C 495-combination table; for strategy we treat a 3rd as the WEAKEST tier and a winner as the STRONGEST). Used by bracket_sim.py to map a team's finishing position to its R32 opponent TYPE.",
+  "matches": [
+    {"m": 73, "a": "2A", "b": "2B"},
+    {"m": 74, "a": "1E", "b": "3:A/B/C/D/F"},
+    {"m": 75, "a": "1F", "b": "2C"},
+    {"m": 76, "a": "1C", "b": "2F"},
+    {"m": 77, "a": "1I", "b": "3:C/D/F/G/H"},
+    {"m": 78, "a": "2E", "b": "2I"},
+    {"m": 79, "a": "1A", "b": "3:C/E/F/H/I"},
+    {"m": 80, "a": "1L", "b": "3:E/H/I/J/K"},
+    {"m": 81, "a": "1D", "b": "3:B/E/F/I/J"},
+    {"m": 82, "a": "1G", "b": "3:A/E/H/I/J"},
+    {"m": 83, "a": "2K", "b": "2L"},
+    {"m": 84, "a": "1H", "b": "2J"},
+    {"m": 85, "a": "1B", "b": "3:E/F/G/I/J"},
+    {"m": 86, "a": "1J", "b": "2H"},
+    {"m": 87, "a": "1K", "b": "3:D/E/I/J/L"},
+    {"m": 88, "a": "2D", "b": "2G"}
+  ],
+  "tier_strength": {"1": "winner (strongest tier)", "2": "runner-up (mid tier)",
+                    "3": "third-placed (weakest qualifying tier)"}
+}
